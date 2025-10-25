@@ -1,0 +1,13 @@
+{
+  "manager": {
+    "loaded": "Plugin loaded: {{name}}",
+    "enabled": "Plugin enabled: {{name}}",
+    "disabled": "Plugin disabled: {{name}}",
+    "not_found": "Plugin not found: {{id}}"
+  },
+  "permissions": {
+    "file_access": "File access required: {{path}}",
+    "network_access": "Network access required: {{endpoint}}",
+    "denied": "Permission denied for {{action}}"
+  }
+}

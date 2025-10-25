@@ -1,0 +1,18 @@
+{
+  "app": {
+    "name": "VRX Server",
+    "description": "Multi-game companion server for VRChat, ChilloutVR, and more"
+  },
+  "errors": {
+    "not_found": "Not found",
+    "internal_error": "Internal server error",
+    "unauthorized": "Unauthorized",
+    "forbidden": "Forbidden",
+    "bad_request": "Bad request"
+  },
+  "success": {
+    "created": "Created successfully",
+    "updated": "Updated successfully",
+    "deleted": "Deleted successfully"
+  }
+}

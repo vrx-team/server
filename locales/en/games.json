@@ -1,0 +1,16 @@
+{
+  "vrchat": {
+    "name": "VRChat",
+    "events": {
+      "player_joined": "{{username}} joined",
+      "player_left": "{{username}} left",
+      "location_change": "Entered {{location}}",
+      "joining_room": "Joining {{location}}",
+      "joined_room": "Successfully joined room"
+    }
+  },
+  "chillout": {
+    "name": "ChilloutVR",
+    "events": {}
+  }
+}

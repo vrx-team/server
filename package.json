@@ -1,0 +1,55 @@
+{
+  "name": "@vrx/server",
+  "version": "0.1.0",
+  "description": "VRX Server - Multi-game companion server for VRChat, ChilloutVR, and more",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "lint": "eslint src --ext .ts",
+    "test": "vitest"
+  },
+  "keywords": [
+    "vrchat",
+    "chillout vr",
+    "osc",
+    "social vr"
+  ],
+  "author": "Bluscream",
+  "license": "MIT",
+  "dependencies": {
+    "@types/tough-cookie": "^4.0.5",
+    "better-sqlite3": "^12.4.1",
+    "chokidar": "^4.0.0",
+    "compression": "^1.7.5",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0",
+    "helmet": "^7.0.0",
+    "i18next": "^23.0.0",
+    "i18next-fs-backend": "^2.3.0",
+    "mongodb": "^6.12.0",
+    "mysql2": "^3.11.5",
+    "node-osc": "^9.1.0",
+    "rate-limiter-flexible": "^5.0.0",
+    "socket.io": "^4.8.1",
+    "tough-cookie": "^6.0.0",
+    "winston": "^3.17.0",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/compression": "^1.7.5",
+    "@types/cors": "^2.8.17",
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.10.2",
+    "@typescript-eslint/eslint-plugin": "^8.19.1",
+    "@typescript-eslint/parser": "^8.19.1",
+    "eslint": "^9.18.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}
